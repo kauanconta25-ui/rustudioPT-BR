@@ -102,10 +102,10 @@ pub enum Tab {
 impl Tab {
     fn title(self) -> &'static str {
         match self {
-            Tab::Viewport => "Visao 3D",
+                        Tab::Viewport => "Visão 3D",
             Tab::Explorer => "Explorador",
             Tab::Properties => "Propriedades",
-            Tab::Output => "Saida",
+            Tab::Output => "Saída",
             Tab::Drafts => "Rascunhos",
             Tab::Bytecode => "Código de máquina",
             Tab::AvatarSettings => "Configurações do avatar",
