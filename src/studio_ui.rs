@@ -37,10 +37,10 @@ impl RibbonTab {
     ];
     pub fn label(self) -> &'static str {
         match self {
-            RibbonTab::Home => "Home",
-            RibbonTab::Model => "Model",
+            RibbonTab::Home => "Início",
+            RibbonTab::Model => "Modelo",
             RibbonTab::Avatar => "Avatar",
-            RibbonTab::Ui => "UI",
+            RibbonTab::Ui => "Interface",
             RibbonTab::Script => "Script",
             RibbonTab::Plugins => "Plugins",
         }
@@ -60,10 +60,10 @@ impl RunType {
     pub const ALL: [RunType; 4] = [RunType::Test, RunType::TestHere, RunType::Run, RunType::ServerClients];
     pub fn label(self) -> &'static str {
         match self {
-            RunType::Test => "Test",
-            RunType::TestHere => "Test Here",
-            RunType::Run => "Run",
-            RunType::ServerClients => "Server & Clients",
+            RunType::Test => "Testar",
+            RunType::TestHere => "Testar aqui",
+            RunType::Run => "Correr",
+            RunType::ServerClients => "Servidor e clientes",
         }
     }
     pub fn available(self) -> bool {
@@ -94,16 +94,16 @@ pub enum PlayClientOpenMode {
 
 impl PlayClientOpenMode {
     pub const ALL: [PlayClientOpenMode; 3] = [
-        PlayClientOpenMode::OsWindow,
+        PlayClientOpenMode::Os Window,
         PlayClientOpenMode::Docked,
-        PlayClientOpenMode::InAppFloating,
+        PlayClientOpenMode::In-App Floating,
     ];
 
     pub fn label(self) -> &'static str {
         match self {
-            PlayClientOpenMode::OsWindow => "OS Window",
-            PlayClientOpenMode::Docked => "Docked",
-            PlayClientOpenMode::InAppFloating => "In-App Floating",
+            PlayClientOpenMode::OsWindow => "Janela do sistema",
+            PlayClientOpenMode::Docked => "Acoplado",
+            PlayClientOpenMode::InAppFloating => "Janela flutuante interna",
         }
     }
 
