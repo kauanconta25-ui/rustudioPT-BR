@@ -102,7 +102,7 @@ pub enum Tab {
 impl Tab {
     fn title(self) -> &'static str {
         match self {
-                        Tab::Viewport => "Visão 3D",
+            Tab::Viewport => "Visão 3D",
             Tab::Explorer => "Explorador",
             Tab::Properties => "Propriedades",
             Tab::Output => "Saída",
@@ -115,9 +115,9 @@ impl Tab {
             Tab::FileSync => "Sincronização de arquivos",
             Tab::Assistant => "Assistente de IA",
             Tab::ControllerEmulator => "Emulador de controles",
-            Tab::Profiler => "Micro profile",
+            Tab::Profiler => "Microprofiler",
             Tab::Script(_) => "Script",
-            Tab::PlayClient(_) => "Play Client",
+            Tab::PlayClient(_) => "Cliente do jogo",
             Tab::Plugin(_) => "Plugin",
             Tab::Addon(id) => id,
         }
