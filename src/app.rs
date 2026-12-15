@@ -31,11 +31,11 @@ pub use rustudio_core::log::{Level, LogLine, tee_log};
 pub enum Tool {
     None,
     Transform,
-    Selecionar,
-    mover,
-    escalar,
-    girar,
-    trancar,
+    select,
+    move,
+    scale,
+    Rotate,
+    lock,
 }
 
 impl Tool {
@@ -47,11 +47,11 @@ impl Tool {
         match self {
             Tool::None => "None",
             Tool::Transform => "Transform",
-            Tool::Select => "Select",
-            Tool::Move => "Move",
-            Tool::Scale => "Scale",
-            Tool::Rotate => "Rotate",
-            Tool::Lock => "Lock",
+            Tool::Select => "Selecionar",
+            Tool::Move => "Mover",
+            Tool::Scale => "escalar",
+            Tool::Rotate => "girar",
+            Tool::Lock => "trancar",
         }
     }
 }
