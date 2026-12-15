@@ -45,8 +45,8 @@ impl Tool {
 
     pub fn label(self) -> &'static str {
         match self {
-            Tool::None => "None",
-            Tool::Transform => "Transform",
+            Tool::None => "Nenhum",
+            Tool::Transform => "Transformar",
             Tool::Select => "Selecionar",
             Tool::Move => "Mover",
             Tool::Scale => "escalar",
