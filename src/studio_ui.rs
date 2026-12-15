@@ -96,7 +96,7 @@ impl PlayClientOpenMode {
     pub const ALL: [PlayClientOpenMode; 3] = [
         PlayClientOpenMode::Os Window,
         PlayClientOpenMode::Docked,
-        PlayClientOpenMode::In-App Floating,
+        PlayClientOpenMode::InAppFloating,
     ];
 
     pub fn label(self) -> &'static str {
